@@ -1,6 +1,6 @@
 ## Usage
 
-In the folder PicoInterpreter/Pico8 you will find a Pico8.cs file. There, the PICO-8 main class is defined.
+In the repository root you will find a Pico8.cs file. There, the PICO-8 main class is defined.
 
 Firstly, you will need to create a new Pico8 object
 
@@ -53,6 +53,8 @@ The Pico8 class has a 'RequestAudioBuffer' method that gives you the next values
 ```c#
 while(soundEffectInstance.PendingBufferCount < 3)
 {
+    // Get a new audio buffer with the default size.
+    // You can also specify the size of the buffer as a function parameter.
     float[] p8Buffer = pico8.audio.RequestBuffer();
     int samplesPerBuffer = p8Buffer.Length;
     
