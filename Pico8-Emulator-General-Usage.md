@@ -1,6 +1,6 @@
 ## Usage
 
-In the repository root you will find a Pico8.cs file. There, the PICO-8 main class is defined.
+In the folder PicoInterpreter/Pico8 you will find a Pico8.cs file. There, the PICO-8 main class is defined.
 
 Firstly, you will need to create a new Pico8 object
 
@@ -38,6 +38,7 @@ Color[] screenColorData = new Color[128 * 128];
 // Give the class instance the array and a function that can take rgb values
 // and interpret it as your choice of data structure.
 pico8.screenColorData = screenColorData;
+// rgb values are given as integers between 0 to 255.
 pico8.rgbToColor = (r, g, b) => new Color(r, g, b);
 ```
 
