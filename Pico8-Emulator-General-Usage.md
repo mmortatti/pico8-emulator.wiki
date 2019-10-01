@@ -93,7 +93,7 @@ To actually run a game you will need to load a .p8 lua file (not the cartridge, 
 pico8.LoadGame("game.lua", new NLuaInterpreter());
 ```
 
-The LoadGame function takes the path to your game and a lua interpreter. You can use another interpreter if you want to, just implement the ILuaInterpreter interface and pass it instead.
+The LoadGame function takes the path to your game and a lua interpreter. You can use another interpreter if you want to, just implement the ILuaInterpreter interface and pass it instead. For reference, [this gist](https://gist.github.com/matheusmortatti/ceef4785183e93899e13da1d33c0c175) contains implementation of the interface using MoonSharp
 
 This function will load the game into the PICO-8 ram, initialize the API and run the _init function on your .p8 file if there is one. To call the update and draw function, simply call:
 
