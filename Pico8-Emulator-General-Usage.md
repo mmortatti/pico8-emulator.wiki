@@ -90,7 +90,7 @@ The code above show an example of usage by Monogame's 'DynamicSoundEffectInstanc
 To actually run a game you will need to load a .p8 lua file (not the cartridge, but the actual file with the code, gfx, map, sfx and music values).
 
 ```c#
-pico8.LoadGame("game.lua", new MoonSharpInterpreter());
+pico8.LoadGame("game.lua", new NLuaInterpreter());
 ```
 
 The LoadGame function takes the path to your game and a lua interpreter. You can use another interpreter if you want to, just implement the ILuaInterpreter interface and pass it instead.
